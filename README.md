@@ -2,7 +2,7 @@
 
 Game tic-tac-toe sederhana pakai React + Vite, styling pakai Tailwind CSS.
 
-Live demo: -
+Live demo: https://tictac-toe-topaz.vercel.app
 
 ## Fitur
 
